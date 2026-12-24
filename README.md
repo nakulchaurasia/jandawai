@@ -14,4 +14,4 @@ Our verified dataset is responsibly curated from open government sources:
 - **PMBI (Jan Aushadhi):** Generic product codes and prices (janaushadhi.gov.in).
 - **NPPA:** Indicative ceiling prices for scheduled branded formulations (nppa.gov.in).
 
-Live demo link: https://cybertony786.github.io/jandawai/
+Live demo link: [https://nakulchaurasia.github.io/jandawai/](https://nakulchaurasia.github.io/jandawai/)
